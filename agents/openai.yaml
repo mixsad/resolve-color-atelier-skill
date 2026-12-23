@@ -1,0 +1,5 @@
+interface:
+  display_name: "达芬奇 ACES 与杜比视界顾问（免费版）"
+  short_description: "不懂达芬奇也能在逐步指导下手动完成影视级 ACES 与全链路杜比视界制作"
+  brand_color: "#6D5DF6"
+  default_prompt: "使用 $resolve-color-atelier-skill，我完全不懂达芬奇和色彩管理。请从素材输入开始，一步步指导我在达芬奇里手动完成影视级 ACES 与全链路杜比视界制作并导出成片。"
